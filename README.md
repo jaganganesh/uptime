@@ -1,0 +1,3 @@
+# uptime
+
+A 24/7 hardware uptime logger and GitHub/GitLab streak monitor built on an **Arduino Uno + WiFi R3 (ATmega328P + ESP8266)** with a **0.96" I2C OLED** (`A4`/`A5`) rendered in a custom **Commodore 64 (C64)** bitmap font. Every day, the ESP8266 automatically commits a Markdown uptime report (`logs/YYYY-MM-DD.md`) to GitHub (`main`) and GitLab (`master`) while fetching true account streaks and 21-week contribution heatmaps. To prevent burn-in, the OLED stays off by default and wakes for 20 seconds via two tactile buttons (`D2` forward, `D3` backward) to navigate between the live Dashboard, GitHub heatmap, and GitLab heatmap—with a 2-second long press triggering an immediate `SYNC` over the internal UART bridge (DIP switches `1` & `2` ON).
